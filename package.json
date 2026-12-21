@@ -1,0 +1,20 @@
+{
+  "name": "ronda-malam",
+  "version": "1.0.0",
+  "description": "Ronda Malam: an Omega night-watch agent crew, built with Tirion, that fixes tech debt while you sleep.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/crew.mjs",
+    "test": "node --test \"test/**/*.test.mjs\" \"sample-app/test/**/*.test.mjs\"",
+    "report": "node src/report.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  }
+}
