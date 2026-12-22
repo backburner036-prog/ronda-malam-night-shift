@@ -1,0 +1,1046 @@
+2026-12-21T17:18:02.177Z SHIFT_START cycles=25 intervalMs=900000 rootDir=/home/hatch/workspace/night-shift-20261221/ronda-malam
+2026-12-21T17:18:02.179Z CYCLE_START cycle=1 total=25
+2026-12-21T17:18:03.529Z SCOUT cycle=1 findings=6 testRuns=0,0,1
+2026-12-21T17:18:03.530Z   finding todo:sample-app/src/inventory.mjs:validate-qty-and-price-are-positive kind=todo safe=true
+2026-12-21T17:18:03.530Z   finding todo:sample-app/src/inventory.mjs:extract-shared-bulk-discount-helper kind=todo safe=true
+2026-12-21T17:18:03.530Z   finding todo:sample-app/src/inventory.mjs:remove-debug-logging kind=todo safe=true
+2026-12-21T17:18:03.530Z   finding todo:sample-app/test/inventory.test.mjs:unskip-when-bug-is-fixed-currently-additem-accepts-negative-qty kind=todo safe=true
+2026-12-21T17:18:03.530Z   finding flaky:sample-app/test/inventory.test.mjs:cache-warmup kind=flaky-test safe=true
+2026-12-21T17:18:03.530Z   finding docs:sample-app/README.md:missing-audit kind=docs-drift safe=true
+2026-12-21T17:20:29.853Z FIX cycle=1 id=todo:sample-app/src/inventory.mjs:validate-qty-and-price-are-positive status=fixed method=tirion
+2026-12-21T17:20:51.374Z WORKFLOW cycle=1 status=succeeded supersteps=6
+2026-12-21T17:20:51.375Z CYCLE_END cycle=1 fix=todo:sample-app/src/inventory.mjs:validate-qty-and-price-are-positive status=fixed method=tirion fallback=false
+2026-12-21T17:20:51.375Z SLEEP cycle=1 nextInMs=900000
+2026-12-21T17:35:51.479Z CYCLE_START cycle=2 total=25
+2026-12-21T17:35:52.771Z SCOUT cycle=2 findings=4 testRuns=0,0,1
+2026-12-21T17:35:52.772Z   finding todo:sample-app/src/inventory.mjs:extract-shared-bulk-discount-helper kind=todo safe=true
+2026-12-21T17:35:52.772Z   finding todo:sample-app/src/inventory.mjs:remove-debug-logging kind=todo safe=true
+2026-12-21T17:35:52.772Z   finding flaky:sample-app/test/inventory.test.mjs:cache-warmup kind=flaky-test safe=true
+2026-12-21T17:35:52.772Z   finding docs:sample-app/README.md:missing-audit kind=docs-drift safe=true
+2026-12-21T17:41:22.186Z FIX cycle=2 id=todo:sample-app/src/inventory.mjs:extract-shared-bulk-discount-helper status=fixed method=tirion
+2026-12-21T17:41:43.958Z WORKFLOW cycle=2 status=succeeded supersteps=6
+2026-12-21T17:41:43.958Z CYCLE_END cycle=2 fix=todo:sample-app/src/inventory.mjs:extract-shared-bulk-discount-helper status=fixed method=tirion fallback=false
+2026-12-21T17:41:43.958Z SLEEP cycle=2 nextInMs=900000
+2026-12-21T17:56:44.042Z CYCLE_START cycle=3 total=25
+2026-12-21T17:56:45.815Z SCOUT cycle=3 findings=3 testRuns=1,0,0
+2026-12-21T17:56:45.815Z   finding todo:sample-app/src/inventory.mjs:remove-debug-logging kind=todo safe=true
+2026-12-21T17:56:45.815Z   finding flaky:sample-app/test/inventory.test.mjs:cache-warmup kind=flaky-test safe=true
+2026-12-21T17:56:45.815Z   finding docs:sample-app/README.md:missing-audit kind=docs-drift safe=true
+2026-12-21T17:59:51.384Z FIX cycle=3 id=todo:sample-app/src/inventory.mjs:remove-debug-logging status=fixed method=tirion
+2026-12-21T18:00:20.634Z WORKFLOW cycle=3 status=succeeded supersteps=6
+2026-12-21T18:00:20.634Z CYCLE_END cycle=3 fix=todo:sample-app/src/inventory.mjs:remove-debug-logging status=fixed method=tirion fallback=false
+2026-12-21T18:00:20.638Z SLEEP cycle=3 nextInMs=900000
+2026-12-21T18:15:20.747Z CYCLE_START cycle=4 total=25
+2026-12-21T18:15:22.052Z SCOUT cycle=4 findings=2 testRuns=0,1,1
+2026-12-21T18:15:22.052Z   finding flaky:sample-app/test/inventory.test.mjs:cache-warmup kind=flaky-test safe=true
+2026-12-21T18:15:22.052Z   finding docs:sample-app/README.md:missing-audit kind=docs-drift safe=true
+2026-12-21T18:18:11.877Z FIX cycle=4 id=flaky:sample-app/test/inventory.test.mjs:cache-warmup status=fixed method=tirion
+2026-12-21T18:18:41.135Z WORKFLOW cycle=4 status=succeeded supersteps=6
+2026-12-21T18:18:41.136Z CYCLE_END cycle=4 fix=flaky:sample-app/test/inventory.test.mjs:cache-warmup status=fixed method=tirion fallback=false
+2026-12-21T18:18:41.150Z SLEEP cycle=4 nextInMs=900000
+2026-12-21T18:33:41.261Z CYCLE_START cycle=5 total=25
+2026-12-21T18:33:44.430Z SCOUT cycle=5 findings=1 testRuns=0,0,0
+2026-12-21T18:33:44.431Z   finding docs:sample-app/README.md:missing-audit kind=docs-drift safe=true
+2026-12-21T18:37:41.073Z FIX cycle=5 id=docs:sample-app/README.md:missing-audit status=fixed method=tirion
+2026-12-21T18:37:59.645Z WORKFLOW cycle=5 status=succeeded supersteps=6
+2026-12-21T18:37:59.645Z CYCLE_END cycle=5 fix=docs:sample-app/README.md:missing-audit status=fixed method=tirion fallback=false
+2026-12-21T18:37:59.655Z SLEEP cycle=5 nextInMs=900000
+2026-12-21T18:52:59.756Z CYCLE_START cycle=6 total=25
+2026-12-21T18:53:01.641Z SCOUT cycle=6 findings=0 testRuns=0,0,0
+2026-12-21T18:53:50.510Z FIX cycle=6 none (no safe unfinished finding)
+2026-12-21T18:54:14.470Z WORKFLOW cycle=6 status=succeeded supersteps=6
+2026-12-21T18:54:14.477Z CYCLE_END cycle=6 fix=none status=none method=none fallback=false
+2026-12-21T18:54:14.486Z SLEEP cycle=6 nextInMs=900000
+2026-12-21T20:27:44.655Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=6; completed fixes will not be repeated
+2026-12-21T20:27:44.663Z CYCLE_START cycle=7 total=25
+2026-12-21T20:27:46.392Z SCOUT cycle=7 findings=0 testRuns=0,0,0
+2026-12-21T20:28:08.518Z FIX cycle=7 none (no safe unfinished finding)
+2026-12-21T20:28:27.528Z WORKFLOW cycle=7 status=succeeded supersteps=6
+2026-12-21T20:28:27.528Z CYCLE_END cycle=7 fix=none status=none method=none fallback=false
+2026-12-21T20:28:27.532Z SLEEP cycle=7 nextInMs=900000
+2026-12-21T22:31:29.317Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=7; completed fixes will not be repeated
+2026-12-21T22:31:29.323Z SEGMENT gapSinceLastHeartbeatMs=6 segmentStartedAt=2026-12-21T22:31:29.323Z
+2026-12-21T22:31:29.324Z SEGMENT_START at=2026-12-21T22:31:29.323Z pid=34976 cyclesCompleted=7 total=32 intervalMs=900000
+2026-12-21T22:31:29.324Z CYCLE_START cycle=8 total=32
+2026-12-21T22:31:30.145Z SCOUT cycle=8 findings=0 testRuns=0,0,0
+2026-12-21T22:31:40.757Z WORKFLOW cycle=8 status=failed supersteps=3
+2026-12-21T22:31:40.757Z WORKFLOW_FALLBACK cycle=8 error=workflow status failed
+2026-12-21T22:31:41.453Z SCOUT cycle=8 findings=0 (fallback)
+2026-12-21T22:31:41.455Z FIX cycle=8 none (no safe unfinished finding)
+2026-12-21T22:31:41.456Z CYCLE_END cycle=8 fix=none status=none method=none fallback=true
+2026-12-21T22:31:41.459Z SLEEP cycle=8 nextInMs=900000
+2026-12-21T22:32:41.510Z HEARTBEAT cycle=8 pid=34976 nextCycleInMs=840000
+2026-12-21T22:33:58.883Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=8; completed fixes will not be repeated
+2026-12-21T22:33:58.885Z SEGMENT gapSinceLastHeartbeatMs=77371 segmentStartedAt=2026-12-21T22:31:29.323Z
+2026-12-21T22:33:58.887Z SEGMENT_START at=2026-12-21T22:31:29.323Z pid=35669 cyclesCompleted=8 total=32 intervalMs=900000
+2026-12-21T22:33:58.888Z CYCLE_START cycle=9 total=32
+2026-12-21T22:34:01.459Z SCOUT cycle=9 findings=0 testRuns=0,0,0
+2026-12-21T22:34:12.169Z WORKFLOW cycle=9 status=failed supersteps=3
+2026-12-21T22:34:12.170Z WORKFLOW_FALLBACK cycle=9 error=workflow status failed
+2026-12-21T22:34:13.347Z SCOUT cycle=9 findings=0 (fallback)
+2026-12-21T22:34:13.349Z FIX cycle=9 none (no safe unfinished finding)
+2026-12-21T22:34:13.351Z CYCLE_END cycle=9 fix=none status=none method=none fallback=true
+2026-12-21T22:34:13.355Z SLEEP cycle=9 nextInMs=900000
+2026-12-21T22:35:24.797Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=9; completed fixes will not be repeated
+2026-12-21T22:35:24.799Z SEGMENT gapSinceLastHeartbeatMs=71442 segmentStartedAt=2026-12-21T22:31:29.323Z
+2026-12-21T22:35:24.800Z SEGMENT_START at=2026-12-21T22:31:29.323Z pid=36453 cyclesCompleted=9 total=34 intervalMs=900000
+2026-12-21T22:35:24.803Z RESUME_SLEEP cycle=9 remainingMs=828548
+2026-12-21T22:36:24.846Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=768548
+2026-12-21T22:37:24.915Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=708548
+2026-12-21T22:38:24.981Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=648548
+2026-12-21T22:39:25.011Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=588548
+2026-12-21T22:40:25.099Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=528548
+2026-12-21T22:41:25.151Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=468548
+2026-12-21T22:42:25.212Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=408548
+2026-12-21T22:43:25.284Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=348548
+2026-12-21T22:44:25.345Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=288548
+2026-12-21T22:45:25.394Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=228548
+2026-12-21T22:46:25.481Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=168548
+2026-12-21T22:47:25.589Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=108548
+2026-12-21T22:48:25.645Z HEARTBEAT cycle=9 pid=36453 nextCycleInMs=48548
+2026-12-21T22:49:14.242Z CYCLE_START cycle=10 total=34
+2026-12-21T22:49:15.900Z SCOUT cycle=10 findings=0 testRuns=0,0,0
+2026-12-21T22:49:31.290Z FIX cycle=10 none (no safe unfinished finding)
+2026-12-21T22:49:43.158Z WORKFLOW cycle=10 status=succeeded supersteps=6
+2026-12-21T22:49:43.159Z CYCLE_END cycle=10 fix=none status=none method=none fallback=false
+2026-12-21T22:49:43.162Z SLEEP cycle=10 nextInMs=900000
+2026-12-21T22:50:43.189Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=840000
+2026-12-21T22:51:43.250Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=780000
+2026-12-21T22:52:43.355Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=720000
+2026-12-21T22:53:43.471Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=660000
+2026-12-21T22:54:43.717Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=600000
+2026-12-21T22:55:43.747Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=540000
+2026-12-21T22:56:43.827Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=480000
+2026-12-21T22:57:43.873Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=420000
+2026-12-21T22:58:43.939Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=360000
+2026-12-21T22:59:43.987Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=300000
+2026-12-21T23:00:44.054Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=240000
+2026-12-21T23:01:44.121Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=180000
+2026-12-21T23:02:44.153Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=120000
+2026-12-21T23:03:44.214Z HEARTBEAT cycle=10 pid=36453 nextCycleInMs=60000
+2026-12-21T23:04:44.299Z CYCLE_START cycle=11 total=34
+2026-12-21T23:04:45.148Z SCOUT cycle=11 findings=0 testRuns=0,0,0
+2026-12-21T23:05:01.587Z FIX cycle=11 none (no safe unfinished finding)
+2026-12-21T23:05:11.799Z WORKFLOW cycle=11 status=succeeded supersteps=6
+2026-12-21T23:05:11.799Z CYCLE_END cycle=11 fix=none status=none method=none fallback=false
+2026-12-21T23:05:11.806Z SLEEP cycle=11 nextInMs=900000
+2026-12-21T23:06:11.834Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=840000
+2026-12-21T23:07:11.894Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=780000
+2026-12-21T23:08:11.917Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=720000
+2026-12-21T23:09:11.978Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=660000
+2026-12-21T23:10:12.015Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=600000
+2026-12-21T23:11:12.093Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=540000
+2026-12-21T23:12:12.131Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=480000
+2026-12-21T23:13:12.179Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=420000
+2026-12-21T23:14:12.227Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=360000
+2026-12-21T23:15:12.289Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=300000
+2026-12-21T23:16:12.334Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=240000
+2026-12-21T23:17:12.395Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=180000
+2026-12-21T23:18:12.427Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=120000
+2026-12-21T23:19:12.494Z HEARTBEAT cycle=11 pid=36453 nextCycleInMs=60000
+2026-12-21T23:20:12.557Z CYCLE_START cycle=12 total=34
+2026-12-21T23:20:14.212Z SCOUT cycle=12 findings=0 testRuns=0,0,0
+2026-12-21T23:41:12.093Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=11; completed fixes will not be repeated
+2026-12-21T23:41:12.112Z SEGMENT gapSinceLastHeartbeatMs=1241419 segmentStartedAt=2026-12-21T23:41:12.112Z
+2026-12-21T23:41:12.113Z SEGMENT_START at=2026-12-21T23:41:12.112Z pid=6915 cyclesCompleted=11 total=34 intervalMs=900000
+2026-12-21T23:41:12.114Z CYCLE_START cycle=12 total=34
+2026-12-21T23:41:12.902Z SCOUT cycle=12 findings=0 testRuns=0,0,0
+2026-12-21T23:41:30.957Z FIX cycle=12 none (no safe unfinished finding)
+2026-12-21T23:41:45.923Z WORKFLOW cycle=12 status=succeeded supersteps=6
+2026-12-21T23:41:45.924Z CYCLE_END cycle=12 fix=none status=none method=none fallback=false
+2026-12-21T23:41:45.928Z SLEEP cycle=12 nextInMs=900000
+2026-12-21T23:42:45.961Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=840000
+2026-12-21T23:43:46.016Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=780000
+2026-12-21T23:44:46.051Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=720000
+2026-12-21T23:45:46.074Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=660000
+2026-12-21T23:46:46.108Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=600000
+2026-12-21T23:47:46.183Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=540000
+2026-12-21T23:48:46.251Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=480000
+2026-12-21T23:49:46.325Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=420000
+2026-12-21T23:50:46.408Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=360000
+2026-12-21T23:51:46.510Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=300000
+2026-12-21T23:52:46.583Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=240000
+2026-12-21T23:53:46.714Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=180000
+2026-12-21T23:54:46.871Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=120000
+2026-12-21T23:55:46.937Z HEARTBEAT cycle=12 pid=6915 nextCycleInMs=60000
+2026-12-21T23:56:46.979Z CYCLE_START cycle=13 total=34
+2026-12-21T23:56:47.839Z SCOUT cycle=13 findings=0 testRuns=0,0,0
+2026-12-21T23:57:25.882Z FIX cycle=13 none (no safe unfinished finding)
+2026-12-21T23:57:38.083Z WORKFLOW cycle=13 status=succeeded supersteps=6
+2026-12-21T23:57:38.083Z CYCLE_END cycle=13 fix=none status=none method=none fallback=false
+2026-12-21T23:57:38.097Z SLEEP cycle=13 nextInMs=900000
+2026-12-21T23:58:38.147Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=840000
+2026-12-21T23:59:38.214Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=780000
+2026-12-22T00:00:38.270Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=720000
+2026-12-22T00:01:38.349Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=660000
+2026-12-22T00:02:38.407Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=600000
+2026-12-22T00:03:38.478Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=540000
+2026-12-22T00:04:38.555Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=480000
+2026-12-22T00:05:38.628Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=420000
+2026-12-22T00:06:38.707Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=360000
+2026-12-22T00:07:38.724Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=300000
+2026-12-22T00:08:38.793Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=240000
+2026-12-22T00:09:38.998Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=180000
+2026-12-22T00:10:39.062Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=120000
+2026-12-22T00:11:39.104Z HEARTBEAT cycle=13 pid=6915 nextCycleInMs=60000
+2026-12-22T00:12:39.180Z CYCLE_START cycle=14 total=34
+2026-12-22T00:12:39.713Z SCOUT cycle=14 findings=0 testRuns=0,0,0
+2026-12-22T00:13:05.066Z FIX cycle=14 none (no safe unfinished finding)
+2026-12-22T00:13:17.121Z WORKFLOW cycle=14 status=succeeded supersteps=6
+2026-12-22T00:13:17.121Z CYCLE_END cycle=14 fix=none status=none method=none fallback=false
+2026-12-22T00:13:17.123Z SLEEP cycle=14 nextInMs=900000
+2026-12-22T00:14:17.161Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=840000
+2026-12-22T00:15:17.226Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=780000
+2026-12-22T00:16:17.291Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=720000
+2026-12-22T00:17:17.351Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=660000
+2026-12-22T00:18:17.398Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=600000
+2026-12-22T00:19:17.470Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=540000
+2026-12-22T00:20:17.540Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=480000
+2026-12-22T00:21:17.601Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=420000
+2026-12-22T00:22:17.661Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=360000
+2026-12-22T00:23:17.716Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=300000
+2026-12-22T00:24:17.788Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=240000
+2026-12-22T00:25:17.847Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=180000
+2026-12-22T00:26:17.915Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=120000
+2026-12-22T00:27:17.998Z HEARTBEAT cycle=14 pid=6915 nextCycleInMs=60000
+2026-12-22T00:28:18.058Z CYCLE_START cycle=15 total=34
+2026-12-22T00:28:18.570Z SCOUT cycle=15 findings=0 testRuns=0,0,0
+2026-12-22T00:28:42.996Z FIX cycle=15 none (no safe unfinished finding)
+2026-12-22T00:28:55.264Z WORKFLOW cycle=15 status=succeeded supersteps=6
+2026-12-22T00:28:55.264Z CYCLE_END cycle=15 fix=none status=none method=none fallback=false
+2026-12-22T00:28:55.266Z SLEEP cycle=15 nextInMs=900000
+2026-12-22T00:29:55.268Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=840000
+2026-12-22T00:30:55.272Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=780000
+2026-12-22T00:31:55.279Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=720000
+2026-12-22T00:32:55.313Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=660000
+2026-12-22T00:33:55.358Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=600000
+2026-12-22T00:34:55.421Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=540000
+2026-12-22T00:35:55.482Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=480000
+2026-12-22T00:36:55.542Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=420000
+2026-12-22T00:37:55.603Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=360000
+2026-12-22T00:38:55.671Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=300000
+2026-12-22T00:39:55.826Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=240000
+2026-12-22T00:40:55.889Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=180000
+2026-12-22T00:41:55.956Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=120000
+2026-12-22T00:42:56.026Z HEARTBEAT cycle=15 pid=6915 nextCycleInMs=60000
+2026-12-22T00:43:56.086Z CYCLE_START cycle=16 total=34
+2026-12-22T00:43:56.645Z SCOUT cycle=16 findings=0 testRuns=0,0,0
+2026-12-22T00:44:09.692Z FIX cycle=16 none (no safe unfinished finding)
+2026-12-22T00:44:25.540Z WORKFLOW cycle=16 status=succeeded supersteps=6
+2026-12-22T00:44:25.540Z CYCLE_END cycle=16 fix=none status=none method=none fallback=false
+2026-12-22T00:44:25.552Z SLEEP cycle=16 nextInMs=900000
+2026-12-22T00:45:25.558Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=840000
+2026-12-22T00:46:25.618Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=780000
+2026-12-22T00:47:25.658Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=720000
+2026-12-22T00:48:25.749Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=660000
+2026-12-22T00:49:25.800Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=600000
+2026-12-22T00:50:25.909Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=540000
+2026-12-22T00:51:26.007Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=480000
+2026-12-22T00:52:26.079Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=420000
+2026-12-22T00:53:26.190Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=360000
+2026-12-22T00:54:26.254Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=300000
+2026-12-22T00:55:26.322Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=240000
+2026-12-22T00:56:26.376Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=180000
+2026-12-22T00:57:26.431Z HEARTBEAT cycle=16 pid=6915 nextCycleInMs=120000
+2026-12-22T01:11:17.807Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=16; completed fixes will not be repeated
+2026-12-22T01:11:17.814Z SEGMENT gapSinceLastHeartbeatMs=831364 segmentStartedAt=2026-12-22T01:11:17.814Z
+2026-12-22T01:11:17.816Z SEGMENT_START at=2026-12-22T01:11:17.814Z pid=8539 cyclesCompleted=16 total=34 intervalMs=900000
+2026-12-22T01:11:17.816Z CYCLE_START cycle=17 total=34
+2026-12-22T01:11:19.131Z SCOUT cycle=17 findings=0 testRuns=0,0,0
+2026-12-22T01:11:34.627Z FIX cycle=17 none (no safe unfinished finding)
+2026-12-22T01:11:49.007Z WORKFLOW cycle=17 status=succeeded supersteps=6
+2026-12-22T01:11:49.008Z CYCLE_END cycle=17 fix=none status=none method=none fallback=false
+2026-12-22T01:11:49.015Z SLEEP cycle=17 nextInMs=900000
+2026-12-22T01:12:49.045Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=840000
+2026-12-22T01:13:49.107Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=780000
+2026-12-22T01:14:49.143Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=720000
+2026-12-22T01:15:49.209Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=660000
+2026-12-22T01:16:49.246Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=600000
+2026-12-22T01:17:49.322Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=540000
+2026-12-22T01:18:49.427Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=480000
+2026-12-22T01:19:49.503Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=420000
+2026-12-22T01:20:49.598Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=360000
+2026-12-22T01:21:49.698Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=300000
+2026-12-22T01:22:49.814Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=240000
+2026-12-22T01:23:49.918Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=180000
+2026-12-22T01:24:50.120Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=120000
+2026-12-22T01:25:50.190Z HEARTBEAT cycle=17 pid=8539 nextCycleInMs=60000
+2026-12-22T01:26:50.264Z CYCLE_START cycle=18 total=34
+2026-12-22T01:26:51.013Z SCOUT cycle=18 findings=0 testRuns=0,0,0
+2026-12-22T01:27:03.778Z FIX cycle=18 none (no safe unfinished finding)
+2026-12-22T01:27:16.763Z WORKFLOW cycle=18 status=succeeded supersteps=6
+2026-12-22T01:27:16.764Z CYCLE_END cycle=18 fix=none status=none method=none fallback=false
+2026-12-22T01:27:16.776Z SLEEP cycle=18 nextInMs=900000
+2026-12-22T01:28:16.792Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=840000
+2026-12-22T01:29:16.856Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=780000
+2026-12-22T01:30:16.881Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=720000
+2026-12-22T01:31:16.941Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=660000
+2026-12-22T01:32:16.969Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=600000
+2026-12-22T01:33:17.041Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=540000
+2026-12-22T01:34:17.101Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=480000
+2026-12-22T01:35:17.178Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=420000
+2026-12-22T01:36:17.243Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=360000
+2026-12-22T01:37:17.302Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=300000
+2026-12-22T01:38:17.356Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=240000
+2026-12-22T01:39:17.416Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=180000
+2026-12-22T01:40:17.486Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=120000
+2026-12-22T01:41:17.544Z HEARTBEAT cycle=18 pid=8539 nextCycleInMs=60000
+2026-12-22T01:42:17.602Z CYCLE_START cycle=19 total=34
+2026-12-22T01:42:18.116Z SCOUT cycle=19 findings=0 testRuns=0,0,0
+2026-12-22T01:42:36.213Z FIX cycle=19 none (no safe unfinished finding)
+2026-12-22T01:42:49.878Z WORKFLOW cycle=19 status=succeeded supersteps=6
+2026-12-22T01:42:49.879Z CYCLE_END cycle=19 fix=none status=none method=none fallback=false
+2026-12-22T01:42:49.883Z SLEEP cycle=19 nextInMs=900000
+2026-12-22T01:43:49.908Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=840000
+2026-12-22T01:44:50.002Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=780000
+2026-12-22T01:45:50.027Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=720000
+2026-12-22T01:46:50.088Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=660000
+2026-12-22T01:47:50.157Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=600000
+2026-12-22T01:48:50.242Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=540000
+2026-12-22T01:49:50.315Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=480000
+2026-12-22T01:50:50.402Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=420000
+2026-12-22T01:51:50.487Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=360000
+2026-12-22T01:52:50.556Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=300000
+2026-12-22T01:53:50.696Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=240000
+2026-12-22T01:54:50.928Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=180000
+2026-12-22T01:55:50.953Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=120000
+2026-12-22T01:56:51.019Z HEARTBEAT cycle=19 pid=8539 nextCycleInMs=60000
+2026-12-22T01:57:51.105Z CYCLE_START cycle=20 total=34
+2026-12-22T01:57:52.331Z SCOUT cycle=20 findings=0 testRuns=0,0,0
+2026-12-22T01:58:01.756Z FIX cycle=20 none (no safe unfinished finding)
+2026-12-22T01:58:11.623Z WORKFLOW cycle=20 status=succeeded supersteps=6
+2026-12-22T01:58:11.623Z CYCLE_END cycle=20 fix=none status=none method=none fallback=false
+2026-12-22T01:58:11.633Z SLEEP cycle=20 nextInMs=900000
+2026-12-22T01:59:11.636Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=840000
+2026-12-22T02:00:11.704Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=780000
+2026-12-22T02:01:11.749Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=720000
+2026-12-22T02:02:11.830Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=660000
+2026-12-22T02:03:11.849Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=600000
+2026-12-22T02:04:11.911Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=540000
+2026-12-22T02:05:12.001Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=480000
+2026-12-22T02:06:12.084Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=420000
+2026-12-22T02:07:12.390Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=360000
+2026-12-22T02:08:12.473Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=300000
+2026-12-22T02:09:12.544Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=240000
+2026-12-22T02:10:12.615Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=180000
+2026-12-22T02:11:12.661Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=120000
+2026-12-22T02:12:12.721Z HEARTBEAT cycle=20 pid=8539 nextCycleInMs=60000
+2026-12-22T02:13:12.794Z CYCLE_START cycle=21 total=34
+2026-12-22T02:13:14.322Z SCOUT cycle=21 findings=0 testRuns=0,0,0
+2026-12-22T02:13:33.164Z FIX cycle=21 none (no safe unfinished finding)
+2026-12-22T02:13:56.561Z WORKFLOW cycle=21 status=succeeded supersteps=6
+2026-12-22T02:13:56.561Z CYCLE_END cycle=21 fix=none status=none method=none fallback=false
+2026-12-22T02:13:56.577Z SLEEP cycle=21 nextInMs=900000
+2026-12-22T02:14:56.620Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=840000
+2026-12-22T02:15:56.680Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=780000
+2026-12-22T02:16:56.739Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=720000
+2026-12-22T02:17:56.814Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=660000
+2026-12-22T02:18:56.871Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=600000
+2026-12-22T02:19:56.938Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=540000
+2026-12-22T02:20:57.025Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=480000
+2026-12-22T02:21:57.105Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=420000
+2026-12-22T02:22:57.167Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=360000
+2026-12-22T02:23:57.258Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=300000
+2026-12-22T02:24:57.422Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=240000
+2026-12-22T02:25:57.504Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=180000
+2026-12-22T02:26:57.572Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=120000
+2026-12-22T02:27:57.606Z HEARTBEAT cycle=21 pid=8539 nextCycleInMs=60000
+2026-12-22T02:28:57.679Z CYCLE_START cycle=22 total=34
+2026-12-22T02:28:58.617Z SCOUT cycle=22 findings=0 testRuns=0,0,0
+2026-12-22T02:29:14.331Z FIX cycle=22 none (no safe unfinished finding)
+2026-12-22T02:29:23.685Z WORKFLOW cycle=22 status=succeeded supersteps=6
+2026-12-22T02:29:23.686Z CYCLE_END cycle=22 fix=none status=none method=none fallback=false
+2026-12-22T02:29:23.692Z SLEEP cycle=22 nextInMs=900000
+2026-12-22T02:30:23.698Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=840000
+2026-12-22T02:31:23.704Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=780000
+2026-12-22T02:32:23.722Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=720000
+2026-12-22T02:33:23.774Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=660000
+2026-12-22T02:34:23.795Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=600000
+2026-12-22T02:35:23.857Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=540000
+2026-12-22T02:36:23.921Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=480000
+2026-12-22T02:37:23.994Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=420000
+2026-12-22T02:38:24.073Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=360000
+2026-12-22T02:39:24.157Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=300000
+2026-12-22T02:40:24.245Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=240000
+2026-12-22T02:41:24.353Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=180000
+2026-12-22T02:42:24.518Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=120000
+2026-12-22T02:43:24.593Z HEARTBEAT cycle=22 pid=8539 nextCycleInMs=60000
+2026-12-22T02:44:24.657Z CYCLE_START cycle=23 total=34
+2026-12-22T02:44:25.172Z SCOUT cycle=23 findings=0 testRuns=0,0,0
+2026-12-22T02:45:16.604Z FIX cycle=23 none (no safe unfinished finding)
+2026-12-22T02:45:27.470Z WORKFLOW cycle=23 status=succeeded supersteps=6
+2026-12-22T02:45:27.472Z CYCLE_END cycle=23 fix=none status=none method=none fallback=false
+2026-12-22T02:45:27.479Z SLEEP cycle=23 nextInMs=900000
+2026-12-22T02:46:27.502Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=840000
+2026-12-22T02:47:27.507Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=780000
+2026-12-22T02:48:27.569Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=720000
+2026-12-22T02:49:27.578Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=660000
+2026-12-22T02:50:27.648Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=600000
+2026-12-22T02:51:27.719Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=540000
+2026-12-22T02:52:27.780Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=480000
+2026-12-22T02:53:27.858Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=420000
+2026-12-22T02:54:27.953Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=360000
+2026-12-22T02:55:28.032Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=300000
+2026-12-22T02:56:28.107Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=240000
+2026-12-22T02:57:28.180Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=180000
+2026-12-22T02:58:28.248Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=120000
+2026-12-22T02:59:28.304Z HEARTBEAT cycle=23 pid=8539 nextCycleInMs=60000
+2026-12-22T03:00:28.365Z CYCLE_START cycle=24 total=34
+2026-12-22T03:00:29.261Z SCOUT cycle=24 findings=0 testRuns=0,0,0
+2026-12-22T03:01:23.539Z FIX cycle=24 none (no safe unfinished finding)
+2026-12-22T03:01:31.728Z WORKFLOW cycle=24 status=succeeded supersteps=6
+2026-12-22T03:01:31.729Z CYCLE_END cycle=24 fix=none status=none method=none fallback=false
+2026-12-22T03:01:31.740Z SLEEP cycle=24 nextInMs=900000
+2026-12-22T03:02:31.795Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=840000
+2026-12-22T03:03:31.803Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=780000
+2026-12-22T03:04:31.883Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=720000
+2026-12-22T03:05:31.914Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=660000
+2026-12-22T03:06:32.004Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=600000
+2026-12-22T03:07:32.106Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=540000
+2026-12-22T03:08:32.180Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=480000
+2026-12-22T03:09:32.250Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=420000
+2026-12-22T03:10:32.360Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=360000
+2026-12-22T03:11:32.466Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=300000
+2026-12-22T03:12:32.553Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=240000
+2026-12-22T03:13:32.660Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=180000
+2026-12-22T03:14:32.747Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=120000
+2026-12-22T03:15:32.970Z HEARTBEAT cycle=24 pid=8539 nextCycleInMs=60000
+2026-12-22T03:32:50.201Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=24; completed fixes will not be repeated
+2026-12-22T03:32:50.218Z SEGMENT gapSinceLastHeartbeatMs=996245 segmentStartedAt=2026-12-22T03:32:50.218Z
+2026-12-22T03:32:50.219Z SEGMENT_START at=2026-12-22T03:32:50.218Z pid=14264 cyclesCompleted=24 total=34 intervalMs=900000
+2026-12-22T03:32:50.219Z CYCLE_START cycle=25 total=34
+2026-12-22T03:32:51.247Z SCOUT cycle=25 findings=0 testRuns=0,0,0
+2026-12-22T03:33:28.336Z FIX cycle=25 none (no safe unfinished finding)
+2026-12-22T03:33:42.155Z WORKFLOW cycle=25 status=succeeded supersteps=6
+2026-12-22T03:33:42.158Z CYCLE_END cycle=25 fix=none status=none method=none fallback=false
+2026-12-22T03:33:42.198Z SLEEP cycle=25 nextInMs=900000
+2026-12-22T03:34:42.250Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=840000
+2026-12-22T03:35:42.320Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=780000
+2026-12-22T03:36:42.378Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=720000
+2026-12-22T03:37:42.454Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=660000
+2026-12-22T03:38:42.508Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=600000
+2026-12-22T03:39:42.572Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=540000
+2026-12-22T03:40:42.645Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=480000
+2026-12-22T03:41:42.691Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=420000
+2026-12-22T03:42:42.763Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=360000
+2026-12-22T03:43:42.823Z HEARTBEAT cycle=25 pid=14264 nextCycleInMs=300000
+2026-12-22T03:44:39.198Z SIGNAL SIGTERM received pid=14264; will stop after current cycle/sleep
+2026-12-22T03:44:43.072Z SHUTDOWN requested during sleep
+2026-12-22T03:44:52.699Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=25; completed fixes will not be repeated
+2026-12-22T03:44:52.703Z SEGMENT gapSinceLastHeartbeatMs=9627 segmentStartedAt=2026-12-22T03:32:50.218Z
+2026-12-22T03:44:52.704Z SEGMENT_START at=2026-12-22T03:32:50.218Z pid=19884 cyclesCompleted=25 total=50 intervalMs=900000
+2026-12-22T03:44:52.704Z RESUME_SLEEP cycle=25 remainingMs=229493
+2026-12-22T03:45:52.757Z HEARTBEAT cycle=25 pid=19884 nextCycleInMs=169493
+2026-12-22T03:46:52.825Z HEARTBEAT cycle=25 pid=19884 nextCycleInMs=109493
+2026-12-22T03:47:52.897Z HEARTBEAT cycle=25 pid=19884 nextCycleInMs=49493
+2026-12-22T03:48:42.451Z CYCLE_START cycle=26 total=50
+2026-12-22T03:48:44.504Z SCOUT cycle=26 findings=0 testRuns=0,0,0
+2026-12-22T03:48:55.543Z WORKFLOW cycle=26 status=failed supersteps=3
+2026-12-22T03:48:55.545Z WORKFLOW_FALLBACK cycle=26 error=workflow status failed
+2026-12-22T03:48:58.739Z SCOUT cycle=26 findings=0 (fallback)
+2026-12-22T03:48:58.749Z FIX cycle=26 none (no safe unfinished finding)
+2026-12-22T03:48:58.749Z CYCLE_END cycle=26 fix=none status=none method=none fallback=true
+2026-12-22T03:48:58.761Z SLEEP cycle=26 nextInMs=900000
+2026-12-22T03:49:58.814Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=840000
+2026-12-22T03:50:58.895Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=780000
+2026-12-22T03:51:59.150Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=720000
+2026-12-22T03:52:59.650Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=660000
+2026-12-22T03:53:59.722Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=600000
+2026-12-22T03:54:59.864Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=540000
+2026-12-22T03:55:59.940Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=480000
+2026-12-22T03:57:00.088Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=420000
+2026-12-22T03:58:00.170Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=360000
+2026-12-22T03:59:00.296Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=300000
+2026-12-22T04:00:00.395Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=240000
+2026-12-22T04:01:00.481Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=180000
+2026-12-22T04:02:00.572Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=120000
+2026-12-22T04:03:00.658Z HEARTBEAT cycle=26 pid=19884 nextCycleInMs=60000
+2026-12-22T04:04:00.793Z CYCLE_START cycle=27 total=50
+2026-12-22T04:04:03.526Z SCOUT cycle=27 findings=0 testRuns=0,0,0
+2026-12-22T04:04:31.885Z FIX cycle=27 none (no safe unfinished finding)
+2026-12-22T04:04:37.637Z WORKFLOW cycle=27 status=succeeded supersteps=6
+2026-12-22T04:04:37.638Z CYCLE_END cycle=27 fix=none status=none method=none fallback=false
+2026-12-22T04:04:37.642Z SLEEP cycle=27 nextInMs=900000
+2026-12-22T04:05:37.696Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=840000
+2026-12-22T04:06:37.795Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=780000
+2026-12-22T04:07:37.845Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=720000
+2026-12-22T04:08:37.974Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=660000
+2026-12-22T04:09:38.138Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=600000
+2026-12-22T04:10:38.281Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=540000
+2026-12-22T04:11:38.352Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=480000
+2026-12-22T04:12:38.459Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=420000
+2026-12-22T04:13:38.578Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=360000
+2026-12-22T04:14:38.653Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=300000
+2026-12-22T04:15:38.726Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=240000
+2026-12-22T04:16:38.788Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=180000
+2026-12-22T04:17:38.850Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=120000
+2026-12-22T04:18:38.912Z HEARTBEAT cycle=27 pid=19884 nextCycleInMs=60000
+2026-12-22T04:19:38.976Z CYCLE_START cycle=28 total=50
+2026-12-22T04:19:42.208Z SCOUT cycle=28 findings=0 testRuns=0,0,0
+2026-12-22T04:20:23.202Z FIX cycle=28 none (no safe unfinished finding)
+2026-12-22T04:20:36.727Z WORKFLOW cycle=28 status=succeeded supersteps=6
+2026-12-22T04:20:36.728Z CYCLE_END cycle=28 fix=none status=none method=none fallback=false
+2026-12-22T04:20:36.732Z SLEEP cycle=28 nextInMs=900000
+2026-12-22T04:21:36.733Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=840000
+2026-12-22T04:22:36.739Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=780000
+2026-12-22T04:23:36.776Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=720000
+2026-12-22T04:24:36.916Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=660000
+2026-12-22T04:25:36.981Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=600000
+2026-12-22T04:26:37.046Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=540000
+2026-12-22T04:27:37.120Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=480000
+2026-12-22T04:28:37.210Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=420000
+2026-12-22T04:29:37.282Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=360000
+2026-12-22T04:30:37.355Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=300000
+2026-12-22T04:31:37.409Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=240000
+2026-12-22T04:32:37.485Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=180000
+2026-12-22T04:33:37.509Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=120000
+2026-12-22T04:34:37.569Z HEARTBEAT cycle=28 pid=19884 nextCycleInMs=60000
+2026-12-22T04:35:37.674Z CYCLE_START cycle=29 total=50
+2026-12-22T04:35:39.560Z SCOUT cycle=29 findings=0 testRuns=0,0,0
+2026-12-22T04:36:15.014Z FIX cycle=29 none (no safe unfinished finding)
+2026-12-22T04:36:30.954Z WORKFLOW cycle=29 status=succeeded supersteps=6
+2026-12-22T04:36:30.955Z CYCLE_END cycle=29 fix=none status=none method=none fallback=false
+2026-12-22T04:36:30.963Z SLEEP cycle=29 nextInMs=900000
+2026-12-22T04:37:31.015Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=840000
+2026-12-22T04:38:31.076Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=780000
+2026-12-22T04:39:31.138Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=720000
+2026-12-22T04:40:31.209Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=660000
+2026-12-22T04:41:31.261Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=600000
+2026-12-22T04:42:31.329Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=540000
+2026-12-22T04:43:31.389Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=480000
+2026-12-22T04:44:31.456Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=420000
+2026-12-22T04:45:31.522Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=360000
+2026-12-22T04:46:31.581Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=300000
+2026-12-22T04:47:31.640Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=240000
+2026-12-22T04:48:31.701Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=180000
+2026-12-22T04:49:31.761Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=120000
+2026-12-22T04:50:31.825Z HEARTBEAT cycle=29 pid=19884 nextCycleInMs=60000
+2026-12-22T04:51:31.917Z CYCLE_START cycle=30 total=50
+2026-12-22T04:51:33.132Z SCOUT cycle=30 findings=0 testRuns=0,0,0
+2026-12-22T04:52:09.957Z FIX cycle=30 none (no safe unfinished finding)
+2026-12-22T04:52:17.708Z WORKFLOW cycle=30 status=succeeded supersteps=6
+2026-12-22T04:52:17.709Z CYCLE_END cycle=30 fix=none status=none method=none fallback=false
+2026-12-22T04:52:17.722Z SLEEP cycle=30 nextInMs=900000
+2026-12-22T04:53:17.762Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=840000
+2026-12-22T04:54:17.831Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=780000
+2026-12-22T04:55:17.896Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=720000
+2026-12-22T04:56:17.992Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=660000
+2026-12-22T04:57:18.049Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=600000
+2026-12-22T04:58:18.109Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=540000
+2026-12-22T04:59:18.182Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=480000
+2026-12-22T05:00:18.249Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=420000
+2026-12-22T05:01:18.311Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=360000
+2026-12-22T05:02:18.372Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=300000
+2026-12-22T05:03:18.391Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=240000
+2026-12-22T05:04:18.459Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=180000
+2026-12-22T05:05:18.601Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=120000
+2026-12-22T05:06:18.689Z HEARTBEAT cycle=30 pid=19884 nextCycleInMs=60000
+2026-12-22T05:07:18.772Z CYCLE_START cycle=31 total=50
+2026-12-22T05:07:19.986Z SCOUT cycle=31 findings=0 testRuns=0,0,0
+2026-12-22T05:07:35.008Z FIX cycle=31 none (no safe unfinished finding)
+2026-12-22T05:07:48.079Z WORKFLOW cycle=31 status=succeeded supersteps=6
+2026-12-22T05:07:48.079Z CYCLE_END cycle=31 fix=none status=none method=none fallback=false
+2026-12-22T05:07:48.090Z SLEEP cycle=31 nextInMs=900000
+2026-12-22T05:08:48.119Z HEARTBEAT cycle=31 pid=19884 nextCycleInMs=840000
+2026-12-22T05:17:44.924Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=31; completed fixes will not be repeated
+2026-12-22T05:17:44.930Z SEGMENT gapSinceLastHeartbeatMs=536731 segmentStartedAt=2026-12-22T05:17:44.930Z
+2026-12-22T05:17:44.934Z SEGMENT_START at=2026-12-22T05:17:44.930Z pid=2897 cyclesCompleted=31 total=50 intervalMs=900000
+2026-12-22T05:17:44.935Z RESUME_SLEEP cycle=31 remainingMs=303154
+2026-12-22T05:18:44.989Z HEARTBEAT cycle=31 pid=2897 nextCycleInMs=243154
+2026-12-22T05:19:45.094Z HEARTBEAT cycle=31 pid=2897 nextCycleInMs=183154
+2026-12-22T05:20:18.488Z SIGNAL SIGTERM received pid=2897; will stop after current cycle/sleep
+2026-12-22T05:20:45.150Z CYCLE_START cycle=32 total=50
+2026-12-22T05:20:48.507Z SCOUT cycle=32 findings=0 testRuns=0,0,0
+2026-12-22T05:21:11.206Z FIX cycle=32 none (no safe unfinished finding)
+2026-12-22T05:21:23.772Z WORKFLOW cycle=32 status=succeeded supersteps=6
+2026-12-22T05:21:23.773Z CYCLE_END cycle=32 fix=none status=none method=none fallback=false
+2026-12-22T05:21:23.778Z SHUTDOWN requested after cycle=32
+2026-12-22T05:21:48.162Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=32; completed fixes will not be repeated
+2026-12-22T05:21:48.400Z SEGMENT gapSinceLastHeartbeatMs=24384 segmentStartedAt=2026-12-22T05:17:44.930Z
+2026-12-22T05:21:48.402Z SEGMENT_START at=2026-12-22T05:17:44.930Z pid=23583 cyclesCompleted=32 total=56 intervalMs=900000
+2026-12-22T05:21:48.405Z RESUME_SLEEP cycle=32 remainingMs=875372
+2026-12-22T05:22:48.447Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=815372
+2026-12-22T05:23:49.696Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=755372
+2026-12-22T05:24:51.083Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=695372
+2026-12-22T05:25:51.151Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=635372
+2026-12-22T05:26:51.223Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=575372
+2026-12-22T05:27:52.549Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=515372
+2026-12-22T05:28:58.461Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=455372
+2026-12-22T05:30:24.528Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=395372
+2026-12-22T05:31:24.596Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=335372
+2026-12-22T05:32:24.677Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=275372
+2026-12-22T05:33:24.751Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=215372
+2026-12-22T05:34:24.817Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=155372
+2026-12-22T05:35:24.883Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=95372
+2026-12-22T05:36:58.176Z HEARTBEAT cycle=32 pid=23583 nextCycleInMs=35372
+2026-12-22T05:38:00.474Z CYCLE_START cycle=33 total=56
+2026-12-22T05:38:05.520Z SCOUT cycle=33 findings=0 testRuns=0,0,0
+2026-12-22T05:39:11.185Z FIX cycle=33 none (no safe unfinished finding)
+2026-12-22T05:39:24.006Z WORKFLOW cycle=33 status=succeeded supersteps=6
+2026-12-22T05:39:24.007Z CYCLE_END cycle=33 fix=none status=none method=none fallback=false
+2026-12-22T05:39:24.021Z SLEEP cycle=33 nextInMs=900000
+2026-12-22T05:40:24.057Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=840000
+2026-12-22T05:41:24.118Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=780000
+2026-12-22T05:42:24.154Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=720000
+2026-12-22T05:43:24.218Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=660000
+2026-12-22T05:44:24.258Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=600000
+2026-12-22T05:45:24.314Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=540000
+2026-12-22T05:46:25.986Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=480000
+2026-12-22T05:47:43.692Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=420000
+2026-12-22T05:48:43.776Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=360000
+2026-12-22T05:49:43.857Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=300000
+2026-12-22T05:50:43.977Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=240000
+2026-12-22T05:51:44.181Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=180000
+2026-12-22T05:52:44.642Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=120000
+2026-12-22T05:54:16.746Z HEARTBEAT cycle=33 pid=23583 nextCycleInMs=60000
+2026-12-22T05:55:16.821Z CYCLE_START cycle=34 total=56
+2026-12-22T05:55:20.446Z SCOUT cycle=34 findings=0 testRuns=0,0,0
+2026-12-22T05:55:48.588Z FIX cycle=34 none (no safe unfinished finding)
+2026-12-22T05:55:59.782Z WORKFLOW cycle=34 status=succeeded supersteps=6
+2026-12-22T05:55:59.785Z CYCLE_END cycle=34 fix=none status=none method=none fallback=false
+2026-12-22T05:55:59.791Z SLEEP cycle=34 nextInMs=900000
+2026-12-22T05:56:59.797Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=840000
+2026-12-22T05:57:59.807Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=780000
+2026-12-22T05:58:59.820Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=720000
+2026-12-22T05:59:59.886Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=660000
+2026-12-22T06:00:59.954Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=600000
+2026-12-22T06:01:59.996Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=540000
+2026-12-22T06:03:00.070Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=480000
+2026-12-22T06:04:00.135Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=420000
+2026-12-22T06:05:00.211Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=360000
+2026-12-22T06:06:00.275Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=300000
+2026-12-22T06:07:00.345Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=240000
+2026-12-22T06:08:00.408Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=180000
+2026-12-22T06:09:00.457Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=120000
+2026-12-22T06:10:00.504Z HEARTBEAT cycle=34 pid=23583 nextCycleInMs=60000
+2026-12-22T06:11:00.577Z CYCLE_START cycle=35 total=56
+2026-12-22T06:11:01.879Z SCOUT cycle=35 findings=0 testRuns=0,0,0
+2026-12-22T06:11:26.025Z FIX cycle=35 none (no safe unfinished finding)
+2026-12-22T06:11:44.069Z WORKFLOW cycle=35 status=succeeded supersteps=6
+2026-12-22T06:11:44.070Z CYCLE_END cycle=35 fix=none status=none method=none fallback=false
+2026-12-22T06:11:44.072Z SLEEP cycle=35 nextInMs=900000
+2026-12-22T06:12:44.113Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=840000
+2026-12-22T06:13:44.173Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=780000
+2026-12-22T06:14:44.208Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=720000
+2026-12-22T06:15:44.246Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=660000
+2026-12-22T06:16:44.275Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=600000
+2026-12-22T06:17:44.282Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=540000
+2026-12-22T06:18:44.342Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=480000
+2026-12-22T06:19:44.406Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=420000
+2026-12-22T06:20:44.480Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=360000
+2026-12-22T06:21:44.520Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=300000
+2026-12-22T06:22:44.585Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=240000
+2026-12-22T06:23:44.656Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=180000
+2026-12-22T06:24:44.724Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=120000
+2026-12-22T06:25:44.776Z HEARTBEAT cycle=35 pid=23583 nextCycleInMs=60000
+2026-12-22T06:26:44.836Z CYCLE_START cycle=36 total=56
+2026-12-22T06:26:45.697Z SCOUT cycle=36 findings=0 testRuns=0,0,0
+2026-12-22T06:27:13.232Z FIX cycle=36 none (no safe unfinished finding)
+2026-12-22T06:27:22.317Z WORKFLOW cycle=36 status=succeeded supersteps=6
+2026-12-22T06:27:22.322Z CYCLE_END cycle=36 fix=none status=none method=none fallback=false
+2026-12-22T06:27:22.401Z SLEEP cycle=36 nextInMs=900000
+2026-12-22T06:28:22.438Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=840000
+2026-12-22T06:29:22.505Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=780000
+2026-12-22T06:30:22.547Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=720000
+2026-12-22T06:31:22.607Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=660000
+2026-12-22T06:32:22.973Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=600000
+2026-12-22T06:33:23.010Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=540000
+2026-12-22T06:34:23.060Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=480000
+2026-12-22T06:35:23.121Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=420000
+2026-12-22T06:36:23.182Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=360000
+2026-12-22T06:37:23.244Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=300000
+2026-12-22T06:38:23.306Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=240000
+2026-12-22T06:39:23.377Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=180000
+2026-12-22T06:40:23.443Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=120000
+2026-12-22T06:41:23.521Z HEARTBEAT cycle=36 pid=23583 nextCycleInMs=60000
+2026-12-22T06:42:23.583Z CYCLE_START cycle=37 total=56
+2026-12-22T06:42:24.148Z SCOUT cycle=37 findings=0 testRuns=0,0,0
+2026-12-22T06:42:45.669Z FIX cycle=37 none (no safe unfinished finding)
+2026-12-22T06:42:55.025Z WORKFLOW cycle=37 status=succeeded supersteps=6
+2026-12-22T06:42:55.026Z CYCLE_END cycle=37 fix=none status=none method=none fallback=false
+2026-12-22T06:42:55.033Z SLEEP cycle=37 nextInMs=900000
+2026-12-22T06:43:55.076Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=840000
+2026-12-22T06:44:55.142Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=780000
+2026-12-22T06:45:55.172Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=720000
+2026-12-22T06:46:55.243Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=660000
+2026-12-22T06:47:55.274Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=600000
+2026-12-22T06:48:55.334Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=540000
+2026-12-22T06:49:55.406Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=480000
+2026-12-22T06:50:55.475Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=420000
+2026-12-22T06:51:55.549Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=360000
+2026-12-22T06:52:55.623Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=300000
+2026-12-22T06:53:55.700Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=240000
+2026-12-22T06:54:55.872Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=180000
+2026-12-22T06:55:55.943Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=120000
+2026-12-22T06:56:55.996Z HEARTBEAT cycle=37 pid=23583 nextCycleInMs=60000
+2026-12-22T06:57:56.063Z CYCLE_START cycle=38 total=56
+2026-12-22T06:57:56.578Z SCOUT cycle=38 findings=0 testRuns=0,0,0
+2026-12-22T06:58:22.946Z FIX cycle=38 none (no safe unfinished finding)
+2026-12-22T06:58:35.100Z WORKFLOW cycle=38 status=succeeded supersteps=6
+2026-12-22T06:58:35.101Z CYCLE_END cycle=38 fix=none status=none method=none fallback=false
+2026-12-22T06:58:35.110Z SLEEP cycle=38 nextInMs=900000
+2026-12-22T06:59:35.148Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=840000
+2026-12-22T07:00:35.209Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=780000
+2026-12-22T07:01:35.247Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=720000
+2026-12-22T07:02:35.308Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=660000
+2026-12-22T07:03:35.346Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=600000
+2026-12-22T07:04:35.407Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=540000
+2026-12-22T07:05:35.458Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=480000
+2026-12-22T07:06:35.526Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=420000
+2026-12-22T07:07:35.584Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=360000
+2026-12-22T07:08:35.682Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=300000
+2026-12-22T07:09:35.764Z HEARTBEAT cycle=38 pid=23583 nextCycleInMs=240000
+2026-12-22T07:12:34.169Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=38; completed fixes will not be repeated
+2026-12-22T07:12:34.184Z SEGMENT gapSinceLastHeartbeatMs=172264 segmentStartedAt=2026-12-22T05:17:44.930Z
+2026-12-22T07:12:34.185Z SEGMENT_START at=2026-12-22T05:17:44.930Z pid=3033 cyclesCompleted=38 total=56 intervalMs=900000
+2026-12-22T07:12:34.185Z RESUME_SLEEP cycle=38 remainingMs=60919
+2026-12-22T07:13:34.237Z HEARTBEAT cycle=38 pid=3033 nextCycleInMs=919
+2026-12-22T07:13:35.158Z CYCLE_START cycle=39 total=56
+2026-12-22T07:13:35.776Z SCOUT cycle=39 findings=0 testRuns=0,0,0
+2026-12-22T07:13:53.202Z FIX cycle=39 none (no safe unfinished finding)
+2026-12-22T07:14:07.453Z WORKFLOW cycle=39 status=succeeded supersteps=6
+2026-12-22T07:14:07.453Z CYCLE_END cycle=39 fix=none status=none method=none fallback=false
+2026-12-22T07:14:07.462Z SLEEP cycle=39 nextInMs=900000
+2026-12-22T07:15:07.502Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=840000
+2026-12-22T07:16:07.552Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=780000
+2026-12-22T07:17:07.605Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=720000
+2026-12-22T07:18:07.702Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=660000
+2026-12-22T07:19:07.764Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=600000
+2026-12-22T07:20:07.812Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=540000
+2026-12-22T07:21:07.892Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=480000
+2026-12-22T07:22:07.967Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=420000
+2026-12-22T07:23:08.027Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=360000
+2026-12-22T07:24:08.088Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=300000
+2026-12-22T07:25:08.235Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=240000
+2026-12-22T07:26:08.268Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=180000
+2026-12-22T07:27:08.334Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=120000
+2026-12-22T07:28:08.386Z HEARTBEAT cycle=39 pid=3033 nextCycleInMs=60000
+2026-12-22T07:29:08.456Z CYCLE_START cycle=40 total=56
+2026-12-22T07:29:11.088Z SCOUT cycle=40 findings=0 testRuns=0,0,0
+2026-12-22T07:29:39.641Z FIX cycle=40 none (no safe unfinished finding)
+2026-12-22T07:29:48.629Z WORKFLOW cycle=40 status=succeeded supersteps=6
+2026-12-22T07:29:48.630Z CYCLE_END cycle=40 fix=none status=none method=none fallback=false
+2026-12-22T07:29:48.633Z SLEEP cycle=40 nextInMs=900000
+2026-12-22T07:30:48.670Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=840000
+2026-12-22T07:31:48.704Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=780000
+2026-12-22T07:32:48.748Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=720000
+2026-12-22T07:33:48.808Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=660000
+2026-12-22T07:34:48.859Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=600000
+2026-12-22T07:35:48.927Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=540000
+2026-12-22T07:36:48.999Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=480000
+2026-12-22T07:37:49.067Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=420000
+2026-12-22T07:38:49.127Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=360000
+2026-12-22T07:39:49.233Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=300000
+2026-12-22T07:40:49.306Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=240000
+2026-12-22T07:41:49.366Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=180000
+2026-12-22T07:42:49.413Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=120000
+2026-12-22T07:43:49.475Z HEARTBEAT cycle=40 pid=3033 nextCycleInMs=60000
+2026-12-22T07:44:49.538Z CYCLE_START cycle=41 total=56
+2026-12-22T07:44:50.133Z SCOUT cycle=41 findings=0 testRuns=0,0,0
+2026-12-22T07:45:11.793Z FIX cycle=41 none (no safe unfinished finding)
+2026-12-22T07:45:24.188Z WORKFLOW cycle=41 status=succeeded supersteps=6
+2026-12-22T07:45:24.188Z CYCLE_END cycle=41 fix=none status=none method=none fallback=false
+2026-12-22T07:45:24.195Z SLEEP cycle=41 nextInMs=900000
+2026-12-22T07:46:24.229Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=840000
+2026-12-22T07:47:24.289Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=780000
+2026-12-22T07:48:24.327Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=720000
+2026-12-22T07:49:24.387Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=660000
+2026-12-22T07:50:24.430Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=600000
+2026-12-22T07:51:24.521Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=540000
+2026-12-22T07:52:24.596Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=480000
+2026-12-22T07:53:24.678Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=420000
+2026-12-22T07:54:24.730Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=360000
+2026-12-22T07:55:24.797Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=300000
+2026-12-22T07:56:24.863Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=240000
+2026-12-22T07:57:24.926Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=180000
+2026-12-22T07:58:24.986Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=120000
+2026-12-22T07:59:25.058Z HEARTBEAT cycle=41 pid=3033 nextCycleInMs=60000
+2026-12-22T08:00:25.075Z CYCLE_START cycle=42 total=56
+2026-12-22T08:00:25.578Z SCOUT cycle=42 findings=0 testRuns=0,0,0
+2026-12-22T08:00:43.168Z FIX cycle=42 none (no safe unfinished finding)
+2026-12-22T08:00:55.304Z WORKFLOW cycle=42 status=succeeded supersteps=6
+2026-12-22T08:00:55.304Z CYCLE_END cycle=42 fix=none status=none method=none fallback=false
+2026-12-22T08:00:55.313Z SLEEP cycle=42 nextInMs=900000
+2026-12-22T08:01:55.317Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=840000
+2026-12-22T08:02:55.324Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=780000
+2026-12-22T08:03:55.334Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=720000
+2026-12-22T08:04:55.365Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=660000
+2026-12-22T08:05:55.398Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=600000
+2026-12-22T08:06:55.443Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=540000
+2026-12-22T08:07:55.509Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=480000
+2026-12-22T08:08:55.593Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=420000
+2026-12-22T08:09:55.654Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=360000
+2026-12-22T08:10:55.710Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=300000
+2026-12-22T08:11:55.784Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=240000
+2026-12-22T08:12:55.850Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=180000
+2026-12-22T08:13:55.884Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=120000
+2026-12-22T08:14:55.913Z HEARTBEAT cycle=42 pid=3033 nextCycleInMs=60000
+2026-12-22T08:15:55.973Z CYCLE_START cycle=43 total=56
+2026-12-22T08:15:57.733Z SCOUT cycle=43 findings=0 testRuns=0,0,0
+2026-12-22T08:16:22.104Z FIX cycle=43 none (no safe unfinished finding)
+2026-12-22T08:16:38.320Z WORKFLOW cycle=43 status=succeeded supersteps=6
+2026-12-22T08:16:38.320Z CYCLE_END cycle=43 fix=none status=none method=none fallback=false
+2026-12-22T08:16:38.323Z SLEEP cycle=43 nextInMs=900000
+2026-12-22T08:17:38.364Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=840000
+2026-12-22T08:18:38.429Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=780000
+2026-12-22T08:19:38.474Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=720000
+2026-12-22T08:20:38.534Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=660000
+2026-12-22T08:21:38.547Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=600000
+2026-12-22T08:22:38.593Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=540000
+2026-12-22T08:23:38.656Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=480000
+2026-12-22T08:24:38.697Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=420000
+2026-12-22T08:25:38.761Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=360000
+2026-12-22T08:26:38.821Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=300000
+2026-12-22T08:27:38.882Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=240000
+2026-12-22T08:28:38.942Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=180000
+2026-12-22T08:29:39.002Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=120000
+2026-12-22T08:30:39.058Z HEARTBEAT cycle=43 pid=3033 nextCycleInMs=60000
+2026-12-22T08:31:39.127Z CYCLE_START cycle=44 total=56
+2026-12-22T08:31:39.896Z SCOUT cycle=44 findings=0 testRuns=0,0,0
+2026-12-22T08:32:02.166Z FIX cycle=44 none (no safe unfinished finding)
+2026-12-22T08:32:18.543Z WORKFLOW cycle=44 status=succeeded supersteps=6
+2026-12-22T08:32:18.543Z CYCLE_END cycle=44 fix=none status=none method=none fallback=false
+2026-12-22T08:32:18.546Z SLEEP cycle=44 nextInMs=900000
+2026-12-22T08:33:18.585Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=840000
+2026-12-22T08:34:18.646Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=780000
+2026-12-22T08:35:18.658Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=720000
+2026-12-22T08:36:18.718Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=660000
+2026-12-22T08:37:18.770Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=600000
+2026-12-22T08:38:18.837Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=540000
+2026-12-22T08:39:18.909Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=480000
+2026-12-22T08:40:18.982Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=420000
+2026-12-22T08:41:19.042Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=360000
+2026-12-22T08:42:19.049Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=300000
+2026-12-22T08:43:19.062Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=240000
+2026-12-22T08:44:19.142Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=180000
+2026-12-22T08:45:19.207Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=120000
+2026-12-22T08:46:19.268Z HEARTBEAT cycle=44 pid=3033 nextCycleInMs=60000
+2026-12-22T08:47:19.330Z CYCLE_START cycle=45 total=56
+2026-12-22T08:47:19.895Z SCOUT cycle=45 findings=0 testRuns=0,0,0
+2026-12-22T08:47:41.902Z FIX cycle=45 none (no safe unfinished finding)
+2026-12-22T08:48:00.526Z WORKFLOW cycle=45 status=succeeded supersteps=6
+2026-12-22T08:48:00.527Z CYCLE_END cycle=45 fix=none status=none method=none fallback=false
+2026-12-22T08:48:00.530Z SLEEP cycle=45 nextInMs=900000
+2026-12-22T08:49:00.570Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=840000
+2026-12-22T08:50:00.634Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=780000
+2026-12-22T08:51:00.682Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=720000
+2026-12-22T08:52:00.742Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=660000
+2026-12-22T08:53:00.806Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=600000
+2026-12-22T08:54:00.906Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=540000
+2026-12-22T08:55:01.016Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=480000
+2026-12-22T08:56:01.090Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=420000
+2026-12-22T08:57:01.157Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=360000
+2026-12-22T08:58:01.187Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=300000
+2026-12-22T08:59:01.250Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=240000
+2026-12-22T09:00:01.315Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=180000
+2026-12-22T09:01:01.375Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=120000
+2026-12-22T09:02:01.435Z HEARTBEAT cycle=45 pid=3033 nextCycleInMs=60000
+2026-12-22T09:03:01.474Z CYCLE_START cycle=46 total=56
+2026-12-22T09:03:01.972Z SCOUT cycle=46 findings=0 testRuns=0,0,0
+2026-12-22T09:03:26.356Z FIX cycle=46 none (no safe unfinished finding)
+2026-12-22T09:03:45.944Z WORKFLOW cycle=46 status=succeeded supersteps=6
+2026-12-22T09:03:45.945Z CYCLE_END cycle=46 fix=none status=none method=none fallback=false
+2026-12-22T09:03:45.948Z SLEEP cycle=46 nextInMs=900000
+2026-12-22T09:04:45.992Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=840000
+2026-12-22T09:05:46.050Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=780000
+2026-12-22T09:06:46.097Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=720000
+2026-12-22T09:07:46.164Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=660000
+2026-12-22T09:08:46.248Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=600000
+2026-12-22T09:09:46.357Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=540000
+2026-12-22T09:10:46.447Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=480000
+2026-12-22T09:11:46.537Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=420000
+2026-12-22T09:12:46.582Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=360000
+2026-12-22T09:13:46.642Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=300000
+2026-12-22T09:14:46.702Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=240000
+2026-12-22T09:15:46.775Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=180000
+2026-12-22T09:16:46.838Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=120000
+2026-12-22T09:17:46.910Z HEARTBEAT cycle=46 pid=3033 nextCycleInMs=60000
+2026-12-22T09:18:46.973Z CYCLE_START cycle=47 total=56
+2026-12-22T09:18:49.012Z SCOUT cycle=47 findings=0 testRuns=0,0,0
+2026-12-22T09:19:22.039Z FIX cycle=47 none (no safe unfinished finding)
+2026-12-22T09:19:34.201Z WORKFLOW cycle=47 status=succeeded supersteps=6
+2026-12-22T09:19:34.201Z CYCLE_END cycle=47 fix=none status=none method=none fallback=false
+2026-12-22T09:19:34.398Z SLEEP cycle=47 nextInMs=900000
+2026-12-22T09:20:34.443Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=840000
+2026-12-22T09:21:34.503Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=780000
+2026-12-22T09:22:34.563Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=720000
+2026-12-22T09:23:34.597Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=660000
+2026-12-22T09:24:34.630Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=600000
+2026-12-22T09:25:34.686Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=540000
+2026-12-22T09:26:34.746Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=480000
+2026-12-22T09:27:34.784Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=420000
+2026-12-22T09:28:34.845Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=360000
+2026-12-22T09:29:34.905Z HEARTBEAT cycle=47 pid=3033 nextCycleInMs=300000
+2026-12-22T09:32:46.442Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=47; completed fixes will not be repeated
+2026-12-22T09:32:46.447Z SEGMENT gapSinceLastHeartbeatMs=191535 segmentStartedAt=2026-12-22T05:17:44.930Z
+2026-12-22T09:32:46.448Z SEGMENT_START at=2026-12-22T05:17:44.930Z pid=2990 cyclesCompleted=47 total=56 intervalMs=900000
+2026-12-22T09:32:46.448Z RESUME_SLEEP cycle=47 remainingMs=107937
+2026-12-22T09:33:46.500Z HEARTBEAT cycle=47 pid=2990 nextCycleInMs=47937
+2026-12-22T09:34:34.502Z CYCLE_START cycle=48 total=56
+2026-12-22T09:34:35.173Z SCOUT cycle=48 findings=0 testRuns=0,0,0
+2026-12-22T09:35:32.262Z FIX cycle=48 none (no safe unfinished finding)
+2026-12-22T09:35:53.253Z WORKFLOW cycle=48 status=succeeded supersteps=6
+2026-12-22T09:35:53.253Z CYCLE_END cycle=48 fix=none status=none method=none fallback=false
+2026-12-22T09:35:53.262Z SLEEP cycle=48 nextInMs=900000
+2026-12-22T09:36:53.320Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=840000
+2026-12-22T09:37:53.336Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=780000
+2026-12-22T09:38:53.405Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=720000
+2026-12-22T09:39:53.446Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=660000
+2026-12-22T09:40:53.506Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=600000
+2026-12-22T09:41:53.571Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=540000
+2026-12-22T09:42:53.658Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=480000
+2026-12-22T09:43:53.728Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=420000
+2026-12-22T09:44:53.788Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=360000
+2026-12-22T09:45:53.812Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=300000
+2026-12-22T09:46:53.872Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=240000
+2026-12-22T09:47:53.933Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=180000
+2026-12-22T09:48:53.996Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=120000
+2026-12-22T09:49:54.096Z HEARTBEAT cycle=48 pid=2990 nextCycleInMs=60000
+2026-12-22T09:50:54.176Z CYCLE_START cycle=49 total=56
+2026-12-22T09:50:54.928Z SCOUT cycle=49 findings=0 testRuns=0,0,0
+2026-12-22T09:51:22.422Z FIX cycle=49 none (no safe unfinished finding)
+2026-12-22T09:51:33.314Z WORKFLOW cycle=49 status=succeeded supersteps=6
+2026-12-22T09:51:33.315Z CYCLE_END cycle=49 fix=none status=none method=none fallback=false
+2026-12-22T09:51:33.318Z SLEEP cycle=49 nextInMs=900000
+2026-12-22T09:52:33.355Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=840000
+2026-12-22T09:53:33.415Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=780000
+2026-12-22T09:54:33.454Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=720000
+2026-12-22T09:55:33.520Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=660000
+2026-12-22T09:56:33.567Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=600000
+2026-12-22T09:57:33.637Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=540000
+2026-12-22T09:58:33.678Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=480000
+2026-12-22T09:59:33.744Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=420000
+2026-12-22T10:00:33.833Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=360000
+2026-12-22T10:01:33.894Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=300000
+2026-12-22T10:02:33.938Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=240000
+2026-12-22T10:03:33.998Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=180000
+2026-12-22T10:04:34.093Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=120000
+2026-12-22T10:05:34.172Z HEARTBEAT cycle=49 pid=2990 nextCycleInMs=60000
+2026-12-22T10:06:34.233Z CYCLE_START cycle=50 total=56
+2026-12-22T10:06:34.800Z SCOUT cycle=50 findings=0 testRuns=0,0,0
+2026-12-22T10:06:54.078Z FIX cycle=50 none (no safe unfinished finding)
+2026-12-22T10:07:07.043Z WORKFLOW cycle=50 status=succeeded supersteps=6
+2026-12-22T10:07:07.043Z CYCLE_END cycle=50 fix=none status=none method=none fallback=false
+2026-12-22T10:07:07.057Z SLEEP cycle=50 nextInMs=900000
+2026-12-22T10:08:07.062Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=840000
+2026-12-22T10:09:07.079Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=780000
+2026-12-22T10:10:07.102Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=720000
+2026-12-22T10:11:07.143Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=660000
+2026-12-22T10:12:07.210Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=600000
+2026-12-22T10:13:07.276Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=540000
+2026-12-22T10:14:07.359Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=480000
+2026-12-22T10:15:07.394Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=420000
+2026-12-22T10:16:07.464Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=360000
+2026-12-22T10:17:07.524Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=300000
+2026-12-22T10:18:07.578Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=240000
+2026-12-22T10:19:07.651Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=180000
+2026-12-22T10:20:07.718Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=120000
+2026-12-22T10:21:07.794Z HEARTBEAT cycle=50 pid=2990 nextCycleInMs=60000
+2026-12-22T10:22:07.841Z CYCLE_START cycle=51 total=56
+2026-12-22T10:22:08.463Z SCOUT cycle=51 findings=0 testRuns=0,0,0
+2026-12-22T10:22:39.988Z FIX cycle=51 none (no safe unfinished finding)
+2026-12-22T10:22:51.673Z WORKFLOW cycle=51 status=succeeded supersteps=6
+2026-12-22T10:22:51.673Z CYCLE_END cycle=51 fix=none status=none method=none fallback=false
+2026-12-22T10:22:51.682Z SLEEP cycle=51 nextInMs=900000
+2026-12-22T10:23:51.724Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=840000
+2026-12-22T10:24:51.837Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=780000
+2026-12-22T10:25:51.883Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=720000
+2026-12-22T10:26:51.959Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=660000
+2026-12-22T10:27:52.000Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=600000
+2026-12-22T10:28:52.057Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=540000
+2026-12-22T10:29:52.098Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=480000
+2026-12-22T10:30:52.174Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=420000
+2026-12-22T10:31:52.202Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=360000
+2026-12-22T10:32:52.258Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=300000
+2026-12-22T10:33:52.334Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=240000
+2026-12-22T10:34:52.414Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=180000
+2026-12-22T10:35:52.484Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=120000
+2026-12-22T10:36:52.549Z HEARTBEAT cycle=51 pid=2990 nextCycleInMs=60000
+2026-12-22T10:37:52.578Z CYCLE_START cycle=52 total=56
+2026-12-22T10:37:53.209Z SCOUT cycle=52 findings=0 testRuns=0,0,0
+2026-12-22T10:39:31.666Z FIX cycle=52 none (no safe unfinished finding)
+2026-12-22T10:39:46.060Z WORKFLOW cycle=52 status=succeeded supersteps=6
+2026-12-22T10:39:46.060Z CYCLE_END cycle=52 fix=none status=none method=none fallback=false
+2026-12-22T10:39:46.065Z SLEEP cycle=52 nextInMs=900000
+2026-12-22T10:40:46.079Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=840000
+2026-12-22T10:41:46.141Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=780000
+2026-12-22T10:42:46.207Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=720000
+2026-12-22T10:43:46.260Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=660000
+2026-12-22T10:44:46.327Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=600000
+2026-12-22T10:45:46.392Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=540000
+2026-12-22T10:46:46.452Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=480000
+2026-12-22T10:47:46.519Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=420000
+2026-12-22T10:48:46.588Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=360000
+2026-12-22T10:49:46.661Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=300000
+2026-12-22T10:50:46.738Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=240000
+2026-12-22T10:51:46.815Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=180000
+2026-12-22T10:52:46.879Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=120000
+2026-12-22T10:53:46.949Z HEARTBEAT cycle=52 pid=2990 nextCycleInMs=60000
+2026-12-22T10:54:47.115Z CYCLE_START cycle=53 total=56
+2026-12-22T10:54:48.277Z SCOUT cycle=53 findings=0 testRuns=0,0,0
+2026-12-22T10:55:05.948Z FIX cycle=53 none (no safe unfinished finding)
+2026-12-22T10:55:21.135Z WORKFLOW cycle=53 status=succeeded supersteps=6
+2026-12-22T10:55:21.136Z CYCLE_END cycle=53 fix=none status=none method=none fallback=false
+2026-12-22T10:55:21.144Z SLEEP cycle=53 nextInMs=900000
+2026-12-22T10:56:21.176Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=840000
+2026-12-22T10:57:21.237Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=780000
+2026-12-22T10:58:21.268Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=720000
+2026-12-22T10:59:21.310Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=660000
+2026-12-22T11:00:21.351Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=600000
+2026-12-22T11:01:21.411Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=540000
+2026-12-22T11:02:21.477Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=480000
+2026-12-22T11:03:21.546Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=420000
+2026-12-22T11:04:21.590Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=360000
+2026-12-22T11:05:21.650Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=300000
+2026-12-22T11:06:21.686Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=240000
+2026-12-22T11:07:21.762Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=180000
+2026-12-22T11:08:21.813Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=120000
+2026-12-22T11:09:21.904Z HEARTBEAT cycle=53 pid=2990 nextCycleInMs=60000
+2026-12-22T11:10:21.986Z CYCLE_START cycle=54 total=56
+2026-12-22T11:10:22.847Z SCOUT cycle=54 findings=0 testRuns=0,0,0
+2026-12-22T11:10:43.609Z FIX cycle=54 none (no safe unfinished finding)
+2026-12-22T11:10:56.019Z WORKFLOW cycle=54 status=succeeded supersteps=6
+2026-12-22T11:10:56.021Z CYCLE_END cycle=54 fix=none status=none method=none fallback=false
+2026-12-22T11:10:56.035Z SLEEP cycle=54 nextInMs=900000
+2026-12-22T11:11:56.070Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=840000
+2026-12-22T11:12:56.087Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=780000
+2026-12-22T11:13:56.121Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=720000
+2026-12-22T11:14:56.196Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=660000
+2026-12-22T11:15:56.229Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=600000
+2026-12-22T11:16:56.296Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=540000
+2026-12-22T11:17:56.352Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=480000
+2026-12-22T11:18:56.429Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=420000
+2026-12-22T11:19:56.481Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=360000
+2026-12-22T11:20:56.542Z HEARTBEAT cycle=54 pid=2990 nextCycleInMs=300000
+2026-12-22T11:24:17.820Z RESUME detected: previous run started 2026-12-21T17:18:02.176Z, cyclesCompleted=54; completed fixes will not be repeated
+2026-12-22T11:24:17.828Z SEGMENT gapSinceLastHeartbeatMs=159385 segmentStartedAt=2026-12-22T05:17:44.930Z
+2026-12-22T11:24:17.829Z SEGMENT_START at=2026-12-22T05:17:44.930Z pid=3260 cyclesCompleted=54 total=56 intervalMs=900000
+2026-12-22T11:24:17.829Z RESUME_SLEEP cycle=54 remainingMs=98205
+2026-12-22T11:25:17.881Z HEARTBEAT cycle=54 pid=3260 nextCycleInMs=38205
+2026-12-22T11:25:56.133Z CYCLE_START cycle=55 total=56
+2026-12-22T11:25:56.738Z SCOUT cycle=55 findings=0 testRuns=0,0,0
+2026-12-22T11:26:16.078Z FIX cycle=55 none (no safe unfinished finding)
+2026-12-22T11:26:25.680Z WORKFLOW cycle=55 status=succeeded supersteps=6
+2026-12-22T11:26:25.681Z CYCLE_END cycle=55 fix=none status=none method=none fallback=false
+2026-12-22T11:26:25.686Z SLEEP cycle=55 nextInMs=900000
+2026-12-22T11:27:25.716Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=840000
+2026-12-22T11:28:25.773Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=780000
+2026-12-22T11:29:25.787Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=720000
+2026-12-22T11:30:25.860Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=660000
+2026-12-22T11:31:25.900Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=600000
+2026-12-22T11:32:25.964Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=540000
+2026-12-22T11:33:26.026Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=480000
+2026-12-22T11:34:26.087Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=420000
+2026-12-22T11:35:26.127Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=360000
+2026-12-22T11:36:26.196Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=300000
+2026-12-22T11:37:26.249Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=240000
+2026-12-22T11:38:26.327Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=180000
+2026-12-22T11:39:26.393Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=120000
+2026-12-22T11:40:26.437Z HEARTBEAT cycle=55 pid=3260 nextCycleInMs=60000
+2026-12-22T11:41:26.516Z CYCLE_START cycle=56 total=56
+2026-12-22T11:41:27.374Z SCOUT cycle=56 findings=0 testRuns=0,0,0
+2026-12-22T11:41:48.506Z FIX cycle=56 none (no safe unfinished finding)
+2026-12-22T11:41:58.632Z WORKFLOW cycle=56 status=succeeded supersteps=6
+2026-12-22T11:41:58.633Z CYCLE_END cycle=56 fix=none status=none method=none fallback=false
+2026-12-22T11:41:58.635Z SHIFT_COMPLETE cycles=56 startedAt=2026-12-21T17:18:02.176Z segmentStartedAt=2026-12-22T05:17:44.930Z finishedAt=2026-12-22T11:41:58.635Z segmentDurationMs=23053705 segmentHours=6.40
+2026-12-22T11:41:58.648Z REPORT failed error=Cannot access 'cleanNote' before initialization
