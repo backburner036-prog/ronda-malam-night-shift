@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test test/",
-    "start": "node src/cli.mjs"
+    "start": "node src/cli.mjs",
+    "audit": "npm audit"
   }
 }
