@@ -119,3 +119,6 @@ MIT license — see `LICENSE`.
 - Pull-the-plug: real `kill -9` mid-shift, `RESUME` 23s later, effects
   ledger unchanged at 5 (see demo video).
 - Morning report: `reports/morning-report.md` (batik kawung + gunungan HTML).
+
+
+SonarQube Cloud analysis: https://sonarcloud.io/summary/overall?id=backburner036-prog_ronda-malam-night-shift&branch=main
