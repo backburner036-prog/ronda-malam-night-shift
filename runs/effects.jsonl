@@ -1,0 +1,5 @@
+{"op":"fix","fixId":"todo:sample-app/src/inventory.mjs:validate-qty-and-price-are-positive","cycle":1,"method":"tirion","at":"2026-12-21T17:20:29.852Z"}
+{"op":"fix","fixId":"todo:sample-app/src/inventory.mjs:extract-shared-bulk-discount-helper","cycle":2,"method":"tirion","at":"2026-12-21T17:41:22.186Z"}
+{"op":"fix","fixId":"todo:sample-app/src/inventory.mjs:remove-debug-logging","cycle":3,"method":"tirion","at":"2026-12-21T17:59:51.382Z"}
+{"op":"fix","fixId":"flaky:sample-app/test/inventory.test.mjs:cache-warmup","cycle":4,"method":"tirion","at":"2026-12-21T18:18:11.876Z"}
+{"op":"fix","fixId":"docs:sample-app/README.md:missing-audit","cycle":5,"method":"tirion","at":"2026-12-21T18:37:41.072Z"}
