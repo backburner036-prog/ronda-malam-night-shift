@@ -106,3 +106,16 @@ MIT license — see `LICENSE`.
    counter continues, and fix ids already in `runs/effects.jsonl` are skipped
    (`skipped-done`), never repeated. Omega checkpoints land in
    `runs/checkpoint.json` / `runs/checkpoints.jsonl` after every superstep.
+
+## Final unattended run (evidence)
+
+- Continuous segment: `2026-12-22T05:17:44.930Z` to `2026-12-22T11:41:58.635Z`
+  = **6.40 hours**, 56 cycles, `SHIFT_COMPLETE` in `runs/night-shift.log`.
+- Heartbeat every 60s while sleeping; largest gap inside the segment was
+  201s (< 5 min), across automatic restarts that resumed from checkpoint.
+- 5 fixes applied by Tirion in cycles 1-5 (`runs/effects.jsonl`), each
+  verified by tests; cycles 6-56 patrolled with 0 findings and never
+  repeated a completed fix.
+- Pull-the-plug: real `kill -9` mid-shift, `RESUME` 23s later, effects
+  ledger unchanged at 5 (see demo video).
+- Morning report: `reports/morning-report.md` (batik kawung + gunungan HTML).
