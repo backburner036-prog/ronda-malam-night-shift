@@ -12,6 +12,7 @@ export function appendLog(runsDir, line) {
   const iso = nowIso();
   const fullLine = `${iso} ${line}\n`;
   appendFileSync(logPath, fullLine);
+  try { writeFileSync(join(runsDir, "heartbeat.json"), JSON.stringify({ at: iso, pid: process.pid, lastLine: line })); } catch {}
   console.log(fullLine.trim());
   return fullLine.trim();
 }
