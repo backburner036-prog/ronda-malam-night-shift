@@ -3,7 +3,7 @@
 // after every superstep, with a deterministic fallback so the shift never
 // dies because a model endpoint hiccuped. Completed fixes are recorded in
 // runs/effects.jsonl and are never repeated after a crash/restart.
-import { writeFileSync, renameSync, mkdirSync } from "node:fs";
+import { writeFileSync, renameSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
@@ -23,8 +23,20 @@ const totalCycles = process.env.RONDA_ONCE === "1" ? 1 : parseInt(process.env.RO
 const intervalMs = parseInt(process.env.RONDA_INTERVAL_MS || "900000", 10); // 15 min
 
 let stopRequested = false;
-process.on("SIGTERM", () => { stopRequested = true; });
-process.on("SIGINT", () => { stopRequested = true; });
+for (const sig of ["SIGTERM", "SIGINT"]) {
+  process.on(sig, () => {
+    stopRequested = true;
+    try { appendLog(runsDir, `SIGNAL ${sig} received pid=${process.pid}; will stop after current cycle/sleep`); } catch {}
+  });
+}
+process.on("uncaughtException", (err) => {
+  try { appendLog(runsDir, `UNCAUGHT ${String(err && err.stack || err).slice(0, 500)}`); } catch {}
+  process.exit(1); // systemd Restart=on-failure resumes from checkpoint/state
+});
+process.on("unhandledRejection", (err) => {
+  try { appendLog(runsDir, `UNHANDLED_REJECTION ${String(err && err.stack || err).slice(0, 500)}`); } catch {}
+  process.exit(1);
+});
 
 // Per-cycle context shared between workflow steps.
 const ctx = { findings: [], triageNote: "", chosenFixId: null, fixStatus: "none", fixMethod: "none" };
@@ -150,7 +162,12 @@ function stepText(output, nodeId) {
   const step = (output.steps || []).find((s) => s.nodeId === nodeId);
   if (!step) return "";
   const raw = step.output ?? step.toolResult?.content ?? "";
-  return typeof raw === "string" ? raw : JSON.stringify(raw);
+  if (typeof raw === "string") {
+    try { const parsed = JSON.parse(raw); if (parsed && typeof parsed.content === "string") return parsed.content; } catch {}
+    return raw;
+  }
+  if (raw && typeof raw.content === "string") return raw.content;
+  return JSON.stringify(raw);
 }
 
 async function runCycle(cycle, state) {
@@ -192,14 +209,43 @@ async function runCycle(cycle, state) {
   });
   state.cyclesCompleted = cycle;
   state.lastCycleStartedAt = startedAt;
+  state.lastCycleEndedAt = nowIso();
   saveState(runsDir, state);
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Sleep in 60s chunks with a timestamped heartbeat, so the run log proves
+// continuous liveness between cycles (a silent 15-min gap hid two deaths).
+async function sleepWithHeartbeat(cycle, ms) {
+  let remaining = ms;
+  while (remaining > 0 && !stopRequested) {
+    const chunk = Math.min(60000, remaining);
+    await sleep(chunk);
+    remaining -= chunk;
+    if (remaining > 0 && !stopRequested) {
+      appendLog(runsDir, `HEARTBEAT cycle=${cycle} pid=${process.pid} nextCycleInMs=${remaining}`);
+      try { writeFileSync(join(runsDir, "heartbeat.json"), JSON.stringify({ at: nowIso(), pid: process.pid, cycle, nextCycleInMs: remaining })); } catch {}
+    }
+  }
+}
+
 export async function runShift() {
   mkdirSync(runsDir, { recursive: true });
   const state = loadState(runsDir);
+  // Read last heartbeat BEFORE any appendLog (appendLog refreshes it).
+  let lastAliveMs = 0;
+  try {
+    const hbPath = join(runsDir, "heartbeat.json");
+    if (existsSync(hbPath)) lastAliveMs = Date.parse(JSON.parse(readFileSync(hbPath, "utf-8")).at) || 0;
+  } catch {}
+  const gapMs = lastAliveMs ? Date.now() - lastAliveMs : Infinity;
+  if (state.startedAt && state.finishedAt && (state.cyclesCompleted || 0) >= totalCycles) {
+    // Guard: a supervisor restart after normal completion must not start a
+    // brand-new shift and repeat work.
+    appendLog(runsDir, `SHIFT_ALREADY_COMPLETE cycles=${state.cyclesCompleted} finishedAt=${state.finishedAt}; exiting without repeating fixes`);
+    return;
+  }
   if (state.startedAt && !state.finishedAt) {
     state.resumedCount = (state.resumedCount || 0) + 1;
     appendLog(runsDir, `RESUME detected: previous run started ${state.startedAt}, cyclesCompleted=${state.cyclesCompleted || 0}; completed fixes will not be repeated`);
@@ -210,15 +256,44 @@ export async function runShift() {
     appendLog(runsDir, `SHIFT_START cycles=${totalCycles} intervalMs=${intervalMs} rootDir=${rootDir}`);
   }
   state.finishedAt = null;
+  // Each (re)start opens a new continuous segment; the >=6h unattended
+  // requirement is verified against the final segment, not wall-clock
+  // since the very first start (which includes dead gaps).
+  // A supervisor auto-restart within 5 min of the last heartbeat is the
+  // pull-the-plug case: still one continuous unattended segment. A longer
+  // dead gap starts a new segment.
+  if (!(state.segmentStartedAt && gapMs < 5 * 60000)) state.segmentStartedAt = nowIso();
+  appendLog(runsDir, `SEGMENT gapSinceLastHeartbeatMs=${Number.isFinite(gapMs) ? gapMs : "none"} segmentStartedAt=${state.segmentStartedAt}`);
+  state.totalCycles = totalCycles;
+  state.intervalMs = intervalMs;
+  state.pid = process.pid;
   saveState(runsDir, state);
+  try { writeFileSync(join(runsDir, "pid"), String(process.pid)); } catch {}
+  appendLog(runsDir, `SEGMENT_START at=${state.segmentStartedAt} pid=${process.pid} cyclesCompleted=${state.cyclesCompleted || 0} total=${totalCycles} intervalMs=${intervalMs}`);
 
   const firstCycle = (state.cyclesCompleted || 0) + 1;
+  // Preserve the 15-min cadence across a restart: if the previous cycle
+  // ended less than one interval ago, sleep only the remainder instead of
+  // skipping the rest of the interval (keeps total unattended duration).
+  if (!state.lastCycleEndedAt) {
+    try {
+      const lines = readFileSync(join(runsDir, "cycles.jsonl"), "utf-8").trim().split("\n");
+      state.lastCycleEndedAt = JSON.parse(lines[lines.length - 1]).endedAt;
+    } catch {}
+  }
+  if (firstCycle > 1 && firstCycle <= totalCycles && state.lastCycleEndedAt && intervalMs > 0) {
+    const waitMs = intervalMs - (Date.now() - Date.parse(state.lastCycleEndedAt));
+    if (waitMs > 1000) {
+      appendLog(runsDir, `RESUME_SLEEP cycle=${firstCycle - 1} remainingMs=${waitMs}`);
+      await sleepWithHeartbeat(firstCycle - 1, waitMs);
+    }
+  }
   for (let cycle = firstCycle; cycle <= totalCycles; cycle++) {
     await runCycle(cycle, state);
     if (stopRequested) { appendLog(runsDir, `SHUTDOWN requested after cycle=${cycle}`); break; }
     if (cycle < totalCycles && intervalMs > 0) {
       appendLog(runsDir, `SLEEP cycle=${cycle} nextInMs=${intervalMs}`);
-      await sleep(intervalMs);
+      await sleepWithHeartbeat(cycle, intervalMs);
       if (stopRequested) { appendLog(runsDir, "SHUTDOWN requested during sleep"); break; }
     }
   }
@@ -226,7 +301,8 @@ export async function runShift() {
   if (!stopRequested && (state.cyclesCompleted || 0) >= totalCycles) {
     state.finishedAt = nowIso();
     saveState(runsDir, state);
-    appendLog(runsDir, `SHIFT_COMPLETE cycles=${state.cyclesCompleted} startedAt=${state.startedAt} finishedAt=${state.finishedAt}`);
+    const segmentMs = state.segmentStartedAt ? Date.parse(state.finishedAt) - Date.parse(state.segmentStartedAt) : 0;
+    appendLog(runsDir, `SHIFT_COMPLETE cycles=${state.cyclesCompleted} startedAt=${state.startedAt} segmentStartedAt=${state.segmentStartedAt} finishedAt=${state.finishedAt} segmentDurationMs=${segmentMs} segmentHours=${(segmentMs / 3600000).toFixed(2)}`);
     try {
       const { buildReport } = await import("./report.mjs");
       const paths = await buildReport({ rootDir, runsDir });
