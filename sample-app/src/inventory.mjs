@@ -11,7 +11,8 @@ export function createInventory() {
 }
 
 export function addItem(inv, sku, qty, price) {
-  // TODO: validate qty and price are positive
+  if (qty <= 0) throw new Error('Qty must be positive');
+  if (price <= 0) throw new Error('Price must be positive');
   inv.set(sku, { qty, price });
   return inv;
 }
@@ -24,14 +25,17 @@ export function removeItem(inv, sku, qty) {
   return inv;
 }
 
+function computeBulkDiscount(qty, price) {
+  if (qty >= 100) {
+    return qty * price * 0.9; // 10% bulk discount
+  }
+  return qty * price;
+}
+
 export function stockValue(inv) {
   let total = 0;
   for (const { qty, price } of inv.values()) {
-    if (qty >= 100) {
-      total += qty * price * 0.9; // 10% bulk discount
-    } else {
-      total += qty * price;
-    }
+    total += computeBulkDiscount(qty, price);
   }
   return total;
 }
@@ -39,15 +43,9 @@ export function stockValue(inv) {
 export function bulkQuote(inv, sku) {
   const item = inv.get(sku);
   if (!item) return 0;
-  // TODO: extract shared bulk discount helper
-  if (item.qty >= 100) {
-    return item.qty * item.price * 0.9;
-  }
-  return item.qty * item.price;
+  return computeBulkDiscount(item.qty, item.price);
 }
 
 export function listItems(inv) {
-  // TODO: remove debug logging
-  console.log("listing items", ...[...inv.entries()]);
-  return [...inv.entries()].map(([sku, { qty, price }]) => ({ sku, qty, price }));
+    return [...inv.entries()].map(([sku, { qty, price }]) => ({ sku, qty, price }));
 }
