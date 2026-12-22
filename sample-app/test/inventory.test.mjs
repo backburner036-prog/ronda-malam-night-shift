@@ -44,18 +44,22 @@ test("listItems returns correct format", () => {
   if (items[0].price !== 8) throw new Error(`Expected price 8, got ${items[0].price}`);
 });
 
-// Skipped test documenting the bug: rejects negative quantity
-test.skip("rejects negative quantity", () => {
-  // TODO: unskip when bug is fixed; currently addItem accepts negative qty
+// Validated test: rejects negative quantity
+test("rejects negative quantity", () => {
   const inv = createInventory();
-  // addItem should throw on negative qty - this documents the seeded bug
-  addItem(inv, "X-001", -5, 10.00);
-  // If we get here, the bug is still present
+  // addItem should throw on negative qty
+  try {
+    addItem(inv, "X-001", -5, 10.00);
+    throw new Error('Expected addItem to throw on negative qty');
+  } catch (e) {
+    if (!e.message.includes('Qty must be positive')) throw e;
+  }
 });
 
-// SEEDED FLAKY TEST: fails randomly about 30% of runs; the night crew should detect and fix it
-test("flaky: cache warmup timing", () => {
-  // This test flakes randomly ~30% of the time due to timing issues
-  // the night crew should detect and fix the underlying pattern
-  if (Math.random() <= 0.3) throw new Error("flaky: random was <= 0.3");
+// Replaced flaky test with deterministic test for bulk quote validation
+test("bulk quote computes 10% discount for qty >= 100", () => {
+  const inv = createInventory();
+  addItem(inv, "B-001", 100, 10.00);
+  const result = bulkQuote(inv, "B-001");
+  if (result !== 900) throw new Error(`Expected 900, got ${result}`);
 });
