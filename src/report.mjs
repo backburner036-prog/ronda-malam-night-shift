@@ -29,6 +29,10 @@ export async function buildReport({ rootDir, runsDir } = {}) {
   const finishedAt = state?.finishedAt || null;
   const cyclesCompleted = state?.cyclesCompleted ?? cycles.length;
 
+  const cleanNote = (note) => {
+    try { const parsed = JSON.parse(note); if (parsed && typeof parsed.content === "string") return parsed.content; } catch {}
+    return note;
+  };
   // --- Markdown ---
   let md = `# Ronda Malam - Morning Report (Laporan Pagi)\n\n`;
   md += `Run window: ${startedAt} to ${finishedAt || "still running"}\n\n`;
@@ -50,7 +54,7 @@ export async function buildReport({ rootDir, runsDir } = {}) {
     md += needsHuman.length ? needsHuman.map((id) => `- ${id}`).join("\n") + "\n"
       : "_All findings from the last cycle have been addressed._\n";
     md += `\n## Cycle notes\n\n`;
-    for (const c of cycles) if (c.reportNote) md += `- Cycle ${c.cycle}: ${c.reportNote}\n`;
+    for (const c of cycles) if (c.reportNote) md += `- Cycle ${c.cycle}: ${cleanNote(c.reportNote)}\n`;
   }
   md += `\n${finishedAt ? "Night shift complete. Selamat pagi." : "Run is still ongoing; check back later."}\n`;
 
@@ -104,7 +108,7 @@ ${cycles.length ? `<table><thead><tr><th>Cycle</th><th>Started</th><th>Findings<
 <div class="card"><h2>Failed or reverted</h2>${list(failed.map((c) => `Cycle ${c.cycle}: <span class="mono">${esc(c.chosenFixId || "-")}</span> -&gt; ${esc(c.fixStatus)}`), "No failures or reverts.")}</div>
 <div class="card"><h2>Needs a human</h2>${list(needsHuman.map((id) => `<span class="mono">${esc(id)}</span>`), "All findings from the last cycle have been addressed.")}</div>
 <h2>Cycle notes</h2>
-${list(cycles.filter((c) => c.reportNote).map((c) => `Cycle ${c.cycle}: ${esc(c.reportNote)}`), "No notes yet.")}
+${list(cycles.filter((c) => c.reportNote).map((c) => `Cycle ${c.cycle}: ${esc(cleanNote(c.reportNote))}`), "No notes yet.")}
 <p class="muted">${finishedAt ? "Night shift complete. Selamat pagi." : "Run is still ongoing; check back later."}</p>
 </div></body></html>\n`;
 
