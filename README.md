@@ -1,5 +1,9 @@
 # Ronda Malam
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+Sponsored by Sandcovery for compute.
+
 ## Pitch
 
 **Ronda malam**: Indonesian neighbourhood night watch. An Omega agent crew that does a boring developer chore overnight — scanning a repo for tech debt, triaging findings, applying safe fixes, and producing a morning report — all while you sleep.
