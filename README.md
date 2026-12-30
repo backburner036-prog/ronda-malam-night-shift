@@ -130,3 +130,5 @@ MIT license — see `LICENSE`.
 SonarQube Cloud analysis: https://sonarcloud.io/summary/overall?id=backburner036-prog_ronda-malam-night-shift&branch=main
 
 **Docs:** [Development guide](docs/DEVELOPMENT.md)
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)
